@@ -63,9 +63,20 @@ flutter pub get
 
 flutter run
 
-Screenshots
+## Screenshots
 
-Screenshots of the application will be added here.
+### Home Screen
+![Home Screen](screenshots/home.png)
+
+### Recipe Details
+![Recipe Details Part 1](screenshots/recipe-details(1).png)
+![Recipe Details Part 2](screenshots/recipe-details(2).png)
+
+### Search
+![Search](screenshots/search.png)
+
+### Favorites
+![Favorites](screenshots/favorites.png)
 
 Student Project
 
