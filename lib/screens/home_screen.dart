@@ -145,7 +145,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   color: Colors.red,
                 ),
                 const SizedBox(height: 15),
-                const Text('Failed to load categories'),
+                const Text('Kitchen is Offline'),
                 const SizedBox(height: 10),
                 ElevatedButton(
                   onPressed: retryLoading,
